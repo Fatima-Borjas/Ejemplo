@@ -1,0 +1,69 @@
+<main class="main d-flex justify-content-center align-items-center">
+  <div class="content text-center">
+    <h1 class="title">Toc toc… 🚪 ¿se puede?</h1>
+
+    <!-- TARJETAS -->
+    <div class="features-container">
+      <app-feature-card
+        *ngFor="let item of features"
+        [item]="item"
+        (select)="onFeatureSelected($event)">
+      </app-feature-card>
+    </div>
+
+    <!-- MINI MODAL -->
+    <div class="modal-backdrop" *ngIf="selectedFeature">
+      <div class="modal-content mini">
+        <button class="close-btn" (click)="cerrarModal()">✖️</button>
+        <h3 class="modal-title">
+          {{ selectedFeature.icon }} {{ selectedFeature.title }}
+        </h3>
+        <p class="modal-description">
+          {{ selectedFeature.description }}
+        </p>
+      </div>
+    </div>
+
+    <!-- BOTÓN CERRAR SESIÓN -->
+    <button type="button" class="btn btn-danger mt-3 w-100" (click)="logout()">
+      Cerrar sesión
+    </button>
+
+     <!-- BOTÓN MODAL -->
+    <button type="button" class="btn btn-primary mt-3 w-100" data-bs-toggle="modal" data-bs-target="#exampleModal">
+      Abrir Modal
+    </button>
+
+  </div>
+</main>
+
+<!-- Modal -->
+<div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="exampleModalLabel">
+          Hola Mundo… ¿otra vez?
+        </h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+
+      <div class="modal-body">
+        <p>Probando función modal 🚀</p>
+      </div>
+
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">
+          Cerrar
+        </button>
+        <button type="button" class="btn btn-primary">
+          Guardar
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer class="inicio-footer">
+  <p>© 2026 Mi Aplicación. Todos los derechos reservados.</p>
+</footer>

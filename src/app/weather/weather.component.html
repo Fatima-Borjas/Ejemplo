@@ -1,0 +1,38 @@
+<main class="weather-page">
+  <h1 class="emoji">🌤️ Clima actual</h1>
+
+  <!-- Contenedor del input y botón -->
+  <!-- Contenedor del input y botón -->
+  <div class="input-container">
+    <div class="input-wrapper">
+      <span class="input-icon">🌍</span>
+      <input type="text" [(ngModel)]="location" placeholder="Ingresa país" />
+    </div>
+    <button class="weather-btn" (click)="obtenerClima()">Mostrar clima</button>
+  </div>
+
+
+  <!-- Mensaje de carga -->
+  <p *ngIf="loading" class="loading">Cargando clima...</p>
+
+  <!-- Mensaje de error -->
+  <p *ngIf="error" class="error">{{ error }}</p>
+
+  <!-- Datos del clima -->
+  <div *ngIf="weather" class="weather-card">
+    <h2>{{ weather.city }}, {{ weather.country }}</h2>
+    <p>🌡️ Temperatura: {{ weather.temperature }}°C</p>
+    <p>💨 Velocidad del viento: {{ weather.windspeed }} km/h</p>
+    <p>🧭 Dirección del viento: {{ weather.winddirection }}°</p>
+  </div>
+
+  <!-- Botón de regreso -->
+ <button class="weather-btn back-btn" (click)="irHome()">
+  🔙 Atrás
+ </button>
+
+
+
+
+
+</main>

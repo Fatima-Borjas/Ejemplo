@@ -1,0 +1,38 @@
+[
+  {
+    "icon": "🌎",
+    "title": "Honduras",
+    "code": "hn",
+    "description": "Ubicado en Centroamérica, limita con Guatemala, El Salvador y Nicaragua. Capital: Tegucigalpa."
+  },
+  {
+    "icon": "🌋",
+    "title": "El Salvador",
+    "code": "sv",
+    "description": "El país más pequeño de Centroamérica. Capital: San Salvador. Zona volcánica."
+  },
+  {
+    "icon": "🏞️",
+    "title": "Guatemala",
+    "code": "gt",
+    "description": "País montañoso con volcanes activos. Capital: Ciudad de Guatemala."
+  },
+  {
+    "icon": "🌊",
+    "title": "Nicaragua",
+    "code": "ni",
+    "description": "El país más grande de Centroamérica. Capital: Managua. Grandes lagos."
+  },
+  {
+    "icon": "🚢",
+    "title": "Panama",
+    "code": "pa",
+    "description": "Conecta América Central y del Sur. Famoso por el Canal de Panamá."
+  },
+  {
+    "icon": "🌴",
+    "title": "Costa Rica",
+    "code": "cr",
+    "description": "Reconocido por su biodiversidad y parques nacionales. Capital: San José."
+  }
+]

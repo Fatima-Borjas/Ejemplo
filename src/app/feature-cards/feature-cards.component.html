@@ -1,0 +1,17 @@
+<div class="home-features">
+
+<!-- feature-cards.component.html -->
+<div class="feature-card" (click)="onClick()">
+  <div class="flag-wrapper" *ngIf="item.code">
+    <img
+      src="https://flagcdn.com/w40/{{ item.code.toLowerCase() }}.png"
+      alt="Bandera {{ item.title }}"
+    />
+  </div>
+
+  <h3>{{ item.icon || '' }} {{ item.title || item.name || '' }}</h3>
+  <p>{{ item.description || item.weather || '' }}</p>
+</div>
+
+
+</div>

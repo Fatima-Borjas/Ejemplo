@@ -1,0 +1,105 @@
+/* ===============================
+   PANTALLA DE CLIMA GLOBAL
+================================ */
+
+.weather-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(circle at top, #a78bfa, #7c3aed);
+  padding: 2rem;
+  animation: fadeIn 0.8s ease;
+  font-family: 'Inter', sans-serif;
+  color: #f8fafc;
+  text-align: center;
+}
+
+/* TITULO */
+.weather-page h1 {
+  font-size: 2.4rem;
+  font-weight: 700;
+  margin-bottom: 2rem;
+  background: linear-gradient(90deg, #e0e7ff, #f5d0fe);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.weather-page h1 .emoji {
+  display: inline-block;
+  animation: float 2s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-4px); }
+}
+
+
+/* ===============================
+   TARJETA DE CLIMA
+================================ */
+.weather-card {
+  background: rgba(255, 255, 255, 0.12);
+  border-radius: 18px;
+  padding: 2.5rem 2rem;
+  max-width: 420px;
+  width: 100%;
+  text-align: center;
+  backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  box-shadow: 0 25px 55px rgba(0, 0, 0, 0.45);
+  animation: slideUp 0.9s ease;
+  margin-bottom: 1.5rem;
+}
+
+/* INFO DEL CLIMA */
+.weather-card p {
+  font-size: 1.05rem;
+  font-weight: 500;
+  margin: 0.8rem 0;
+}
+
+/* ===============================
+   BOTONES
+================================ */
+.weather-btn {
+  padding: 0.8rem 2.2rem;
+  border-radius: 999px;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  border: none;
+  color: white;
+  background: linear-gradient(135deg, #6366f1, #a855f7);
+  box-shadow: 0 10px 30px rgba(99, 102, 241, 0.45);
+  transition: all 0.35s ease;
+}
+
+.weather-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 18px 45px rgba(168, 85, 247, 0.55);
+}
+
+.weather-btn:active {
+  transform: scale(0.97);
+}
+
+/* BOTON ATRAS */
+.back-btn {
+  background: linear-gradient(135deg, #f43f5e, #f97316);
+  margin-top: 1rem;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+

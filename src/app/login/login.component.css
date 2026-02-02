@@ -1,0 +1,185 @@
+:host {
+  --bg: oklch(81.014% 0.00114 201.572);
+  --gradient-btn: linear-gradient(135deg, #ff6ec4, #7873f5);
+  --gradient-btn-hover: linear-gradient(135deg, #ff4ec4, #5c63ff);
+
+  font-family: "Inter", system-ui, sans-serif;
+}
+
+/* ===== BODY ===== */
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--bg);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* ===== CONTENEDOR PRINCIPAL ===== */
+.login-container {         
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 1rem;
+  box-sizing: border-box;
+  /* quitamos el gradiente de la tarjeta */
+  background: var(--bg);
+}
+
+/* ===== LOGIN “PLANO” ===== */
+.login-card {
+  width: 100%;
+  max-width: 400px;
+  padding: 2rem 1rem;
+  box-sizing: border-box;
+  color: white;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+
+  /* quitamos fondo, bordes y sombra */
+  background: transparent;
+  border-radius: 0;
+  box-shadow: none;
+
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeInUp 0.6s forwards;
+}
+
+/* ===== ICONO ===== */
+.login-icon {
+  text-align: center;
+  font-size: 4rem;
+  margin-bottom: 1rem;
+  opacity: 0.9;
+}
+
+.login-card h1 {
+  font-size: 2.2rem;
+  text-align: center;
+  margin-bottom: 0.8rem;
+}
+
+.login-card p {
+  text-align: center;
+  font-size: 1rem;
+  margin-bottom: 1.5rem;
+  opacity: 0.9;
+}
+
+/* ===== INPUTS ===== */
+.input-group {
+  margin-bottom: 1rem;
+}
+
+.input-group label {
+  display: block;
+  text-align: center;
+  margin-bottom: 0.5rem;
+}
+
+/* ===== INPUT WRAPPER ===== */
+.input-wrapper {
+  position: relative;
+  width: 100%;
+}
+
+/* ===== ICONO INPUT ===== */
+.input-icon {
+  position: absolute;
+  left: 1rem;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 1.1rem;
+  color: rgba(255, 255, 255, 0.9);
+  pointer-events: none;
+}
+
+/* ===== INPUT ===== */
+.input-wrapper input {
+  width: 100%;
+  height: 48px;
+  padding-left: 3rem;
+  padding-right: 1rem;
+  border-radius: 0.75rem;
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  background: rgba(255, 255, 255, 0.18);
+  color: white;
+  font-size: 0.95rem;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  text-align: left;
+}
+
+.input-wrapper input::placeholder {
+  color: rgba(255, 255, 255, 0.8);
+  font-weight: 400;
+}
+
+.input-wrapper input:focus {
+  outline: none;
+  border-color: white;
+  box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.3);
+}
+
+/* ===== BOTÓN ===== */
+.btn-login {
+  width: 100%;
+  padding: 0.85rem;
+  margin-top: 1rem;
+  background: var(--gradient-btn);
+  border: none;
+  border-radius: 0.75rem;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.btn-login:hover {
+  background: var(--gradient-btn-hover);
+}
+
+/* ===== LINK ===== */
+.forgot {
+  display: block;
+  text-align: center;
+  margin-top: 1rem;
+  color: white;
+  text-decoration: none;
+}
+
+/* ===== ERROR ===== */
+.error-text {
+  color: #ff5c5c;
+  font-size: 0.85rem;
+  text-align: center;
+  margin-top: 0.4rem;
+}
+
+/* ===== ANIMACIÓN ===== */
+@keyframes fadeInUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ===== MEDIA QUERY ===== */
+@media (min-width: 768px) {
+  .login-container {
+    padding: 2rem;
+  }
+
+  .login-card {
+    /* sigue plano, sin fondo ni bordes */
+    height: auto;
+  }
+}

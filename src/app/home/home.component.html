@@ -1,0 +1,31 @@
+<app-navbar></app-navbar>
+
+<section class="home">
+
+  <!-- Contenedor de todas las tarjetas -->
+  <div class="home-features">
+  <app-feature-card
+    *ngFor="let item of features"
+    [item]="item"
+    (select)="onFeatureSelected($event)">
+  </app-feature-card>
+  </div>
+
+
+  <!-- Modal -->
+  <div class="modal-backdrop" *ngIf="selectedFeature && weatherData">
+    <div class="modal-content mini">
+      <button class="close-btn" (click)="cerrarModal()">✖️</button>
+
+      <h3 class="modal-title">
+        🌤️ Clima en {{ weatherData.city }}, {{ weatherData.country }}
+      </h3>
+
+      <div class="weather-info">
+        <p>🌡️ <strong>{{ weatherData.temperature }} °C</strong></p>
+        <p>💨 Viento: {{ weatherData.wind }} km/h</p>
+      </div>
+    </div>
+  </div>
+
+</section>

@@ -1,0 +1,38 @@
+[
+  {
+    "icon": "🇭🇳",
+    "title": "Honduras",
+    "code": "hn", 
+    "description": "Clima de Honduras"
+  },
+  {
+    "icon": "🇸🇻",
+    "title": "El Salvador",
+    "code": "sv",
+    "description": "Clima de El Salvador"
+  },
+  {
+    "icon": "🇬🇹",
+    "title": "Guatemala",
+    "code": "gt",
+    "description": "Clima de Guatemala"
+  },
+  {
+    "icon": "🇳🇮",
+    "title": "Nicaragua",
+    "code": "ni",
+    "description": "Clima de Nicaragua"
+  },
+  {
+    "icon": "🇵🇦",
+    "title": "Panama",
+    "code": "pa",
+    "description": "Clima de Panama"
+  },
+  {
+    "icon": "🇨🇷",
+    "title": "Costa Rica",
+    "code": "cr",
+    "description": "Clima de Costa Rica"
+  }
+]
